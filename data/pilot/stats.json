@@ -1,0 +1,118 @@
+{
+  "run_config": {
+    "generated_at_utc": "2026-12-03T10:35:57.617758+00:00",
+    "model": "qwen2.5:3b",
+    "model_info": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "size": 1929912432,
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M"
+    },
+    "seed_start": 0,
+    "seed_end": 9,
+    "num_tasks": 10,
+    "k": 4,
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "num_predict": 384,
+    "reproduce_offline_cmd": "python -m src.verify_dataset --data-dir data/pilot"
+  },
+  "summary": {
+    "num_tasks": 10,
+    "total_rollouts": 40,
+    "v1_pass_count": 11,
+    "v1_pass_rate": 0.275,
+    "v2_pass_count": 11,
+    "v2_pass_rate": 0.275,
+    "v1_pass_but_v2_fail_count": 0,
+    "v1_pass_but_v2_fail_reasons": {},
+    "sft_kept_after_dedupe": 10,
+    "duplicate_pass_removed": 1,
+    "verifier_fail_count": 29,
+    "rejected_total_logged": 30,
+    "dpo_pairs_count": 13,
+    "tasks_with_at_least_one_pass": 6,
+    "tasks_mixed_pass_and_fail": 6,
+    "tasks_all_pass": 0,
+    "tasks_all_fail": 4,
+    "avg_latency_s": 2.375,
+    "total_generation_s": 95.01
+  },
+  "fail_reason_counts": {
+    "sql_syntax_or_runtime_error": 22,
+    "public_result_mismatch": 7
+  },
+  "per_template": {
+    "T01_category_revenue_top": {
+      "rollouts": 4,
+      "v1_pass": 1,
+      "v2_pass": 1,
+      "sft_kept": 1,
+      "v2_pass_rate": 0.25
+    },
+    "T02_city_high_spenders": {
+      "rollouts": 4,
+      "v1_pass": 1,
+      "v2_pass": 1,
+      "sft_kept": 1,
+      "v2_pass_rate": 0.25
+    },
+    "T03_never_sold_completed": {
+      "rollouts": 4,
+      "v1_pass": 3,
+      "v2_pass": 3,
+      "sft_kept": 2,
+      "v2_pass_rate": 0.75
+    },
+    "T04_above_category_avg_price": {
+      "rollouts": 4,
+      "v1_pass": 3,
+      "v2_pass": 3,
+      "sft_kept": 3,
+      "v2_pass_rate": 0.75
+    },
+    "T05_multi_category_customers": {
+      "rollouts": 4,
+      "v1_pass": 0,
+      "v2_pass": 0,
+      "sft_kept": 0,
+      "v2_pass_rate": 0.0
+    },
+    "T06_city_cancel_rate": {
+      "rollouts": 4,
+      "v1_pass": 2,
+      "v2_pass": 2,
+      "sft_kept": 2,
+      "v2_pass_rate": 0.5
+    },
+    "T07_tier_avg_order_value": {
+      "rollouts": 4,
+      "v1_pass": 0,
+      "v2_pass": 0,
+      "sft_kept": 0,
+      "v2_pass_rate": 0.0
+    },
+    "T08_monthly_revenue_above_avg": {
+      "rollouts": 4,
+      "v1_pass": 0,
+      "v2_pass": 0,
+      "sft_kept": 0,
+      "v2_pass_rate": 0.0
+    },
+    "T09_low_stock_hot_products": {
+      "rollouts": 4,
+      "v1_pass": 1,
+      "v2_pass": 1,
+      "sft_kept": 1,
+      "v2_pass_rate": 0.25
+    },
+    "T10_top_customer_per_tier": {
+      "rollouts": 4,
+      "v1_pass": 0,
+      "v2_pass": 0,
+      "sft_kept": 0,
+      "v2_pass_rate": 0.0
+    }
+  }
+}
